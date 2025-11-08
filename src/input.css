@@ -1,0 +1,507 @@
+@import "tailwindcss";
+
+@theme {
+  --color-beige-neutral: #e0d4b4;
+}
+
+.modal {
+  @apply hidden fixed top-0 left-0 w-full h-full bg-black/50 justify-center items-center p-4 m-0 max-w-none max-h-none;
+}
+
+.modal-box {
+  @apply bg-gray-900 rounded-lg p-5 shadow-md relative max-h-[87vh] w-[800px] overflow-y-auto;
+}
+
+.modal-box-dos {
+  @apply bg-gray-900 rounded-lg shadow-md relative max-h-[87vh] w-[800px] overflow-y-auto;
+}
+
+dialog[open] {
+  @apply flex;
+}
+
+.parati-bg {
+  background-image: url('./img/ASTERIA-2000.webp');
+}
+
+.funcion-bg {
+  background-image: url('./img/ASTERIA-f3.webp');
+}
+
+.fondo-estrellas {
+  background-image: url('./img/fondo-estrellado1.webp');
+  background-repeat: repeat-x;
+  background-position: top;
+  background-size: 600px 400px;
+}
+
+.mb-24 {
+  margin-bottom: 96px;
+}
+
+.sub-titulo-section {
+  @apply text-4xl md:text-5xl font-bold text-white text-center md:pt-3 mt-4;
+}
+
+/*
+* parati
+*/
+.parati {
+  @apply bg-black flex justify-center;
+}
+
+.contenedor-parati {
+  @apply bg-black w-[800px] bg-size-[800px_auto] bg-no-repeat bg-top text-white;
+}
+
+/*.titulo-parati {
+    @apply text-4xl md:text-5xl font-bold text-white text-center md:pt-3;
+}*/
+.texto-parati {
+  @apply text-gray-300 text-center max-w-3xl mx-auto px-5 pt-6 leading-7;
+}
+
+/*
+* servicio
+*/
+.servicios {
+  @apply text-white py-16 bg-black;
+}
+
+.titulo-servicios {
+  @apply text-4xl text-center md:text-5xl font-bold tracking-tight mb-8 text-gray-200 drop-shadow-lg;
+}
+
+.servicios-principal {
+  @apply max-w-7xl mx-auto grid gap-6 grid-cols-1 md:grid-cols-3 px-4 md:px-0;
+}
+
+.servicio-principal {
+  @apply rounded-md bg-cover bg-no-repeat;
+}
+
+.contenedor-servicio-principal {
+  @apply p-3 bg-gray-900 rounded-md flex flex-col items-start space-y-4 rounded-b-md;
+}
+
+.btn-servicio {
+  @apply bg-emerald-800 hover:bg-emerald-600 mx-auto w-full text-gray-200 py-2 rounded-sm font-medium cursor-pointer;
+}
+
+.img-servicio {
+  @apply rounded-t-md mask-x-from-90% mask-y-from-90%;
+}
+
+.titulo-servicio {
+  @apply text-beige-neutral text-xl font-bold mx-auto;
+}
+
+.subtitulo-servicio {
+  @apply text-beige-neutral text-xl font-bold;
+}
+
+.lista-servicio {
+  @apply list-disc list-inside space-y-1;
+}
+
+.lista-subtitulo {
+  @apply font-semibold text-beige-neutral/85;
+}
+
+.lista-servicio-espaciada {
+  @apply list-disc list-inside space-y-2 text-gray-200;
+}
+
+/*
+*Preguntas
+*Testimonios
+*/
+.contenedor {
+  @apply px-3 md:px-0 my-20 space-y-14;
+}
+
+.carta {
+  @apply max-w-7xl mx-auto;
+}
+
+.contenedor-slider {
+  @apply grid gap-8 grid-cols-1 sm:grid-cols-2 md:grid-cols-3;
+}
+
+.next-left {
+  @apply absolute left-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white pt-0 pb-2 pl-2 pr-2 rounded-full hover:bg-black/100 hidden lg:block text-3xl;
+}
+
+.next-right {
+  @apply absolute right-2 top-1/2 transform -translate-y-1/2 bg-black/50 text-white pt-0 pb-2 pl-2 pr-2 rounded-full hover:bg-black/100 hidden lg:block text-3xl;
+}
+
+.contenedor-indicadores {
+  @apply flex justify-center space-x-2 mt-2;
+}
+
+.indicator-base {
+  @apply w-2 h-2 bg-gray-400 rounded-full transition-all duration-300;
+}
+
+.indicator-active {
+  @apply w-6 bg-white rounded-full transition-all duration-300;
+}
+
+.glass {
+  @apply bg-black/70 backdrop-blur-sm shadow-xl;
+}
+
+/**contactanos**/
+.contacto-contenedor {
+  @apply max-w-4xl mx-auto text-gray-100 pb-8 rounded-2xl space-y-6;
+}
+
+.contacto-titulo {
+  @apply text-3xl font-bold text-center text-white px-12 md:px-0;
+}
+
+.contacto-parrafo {
+  @apply text-gray-300 max-w-2xl mx-auto px-4 md:px-10 leading-7 text-lg text-center;
+}
+
+.boton-contacto {
+  @apply text-white bg-emerald-800 hover:bg-emerald-600 font-medium py-3 px-6 rounded-sm;
+}
+
+.contactanos-img {
+  @apply mx-auto h-52 mask-b-from-90%;
+}
+
+.contactanos-container {
+  @apply max-w-4xl mx-auto text-gray-100 pb-8 rounded-2xl space-y-6;
+}
+
+.contactanos-title {
+  @apply text-3xl font-bold text-center text-white px-12 md:px-0;
+}
+
+.contactanos-parrafo {
+  @apply text-lg leading-relaxed text-gray-300 text-center;
+}
+
+.contactanos-redes-wrapper {
+  @apply flex gap-6 justify-center;
+}
+
+.icono-red-social {
+  @apply size-8 fill-gray-300 hover:fill-gray-100;
+}
+
+/**modal**/
+.modal-contenido {
+  @apply bg-gray-700 text-white p-8 space-y-6;
+}
+
+.modal-titulo {
+  @apply text-3xl sm:text-4xl font-bold text-center text-beige-neutral;
+}
+
+.modal-descripcion {
+  @apply text-lg text-white/90 text-center;
+}
+
+.modal-subtitulo {
+  @apply text-2xl font-semibold text-beige-neutral;
+}
+
+.modal-lista-titulo {
+  @apply font-bold text-lg text-beige-neutral/85;
+}
+
+.modal-lista {
+  @apply list-disc list-inside space-y-1;
+}
+
+.modal-info {
+  @apply mt-8 bg-beige-neutral/5 border border-beige-neutral rounded-xl p-4 text-beige-neutral/85 text-center;
+}
+
+.btn-modal {
+  @apply text-center bg-emerald-800 rounded-sm py-2 text-white hover:bg-emerald-600 font-medium;
+}
+
+
+/**comofunciona**/
+.img-comofunciona {
+  @apply mx-auto h-52 mask-b-from-90%;
+}
+
+.comofunciona-texto {
+  @apply text-center mb-12 max-w-7xl mx-auto;
+}
+
+.comofunciona-titulo {
+  @apply text-4xl font-bold my-7;
+}
+
+.comofunciona-parrafo {
+  @apply text-gray-300 max-w-2xl mx-auto px-4 md:px-10 leading-7;
+}
+
+.comofunciona-pasos {
+  @apply max-w-2xl mx-auto px-6 md:px-0;
+}
+
+.comofunciona-pasos-titulo {
+  @apply text-beige-neutral text-4xl font-bold;
+}
+
+.lista-pasos {
+  @apply text-gray-200 mt-3 space-y-2;
+}
+
+.paso-negrita {
+  @apply font-medium text-beige-neutral;
+}
+
+/**preguntas**/
+.img-preguntas {
+  @apply mx-auto h-52 mask-b-from-90%;
+}
+
+.preguntas-titulo {
+  @apply text-gray-200 text-4xl text-center font-bold mb-7;
+}
+
+.pregunta-tarjeta {
+  @apply bg-gray-900 border-s-4 border-beige-neutral rounded-lg p-6 space-y-4;
+}
+
+.pregunta-tarjeta p:first-child {
+  @apply text-xl font-medium text-beige-neutral;
+}
+
+.pregunta-tarjeta p:last-child {
+  @apply text-white w-full;
+}
+
+
+/**testimonios**/
+.img-como-funciona {
+  @apply mx-auto h-52 mask-b-from-90%;
+}
+
+.preguntas-titulo {
+  @apply text-gray-200 text-4xl text-center font-bold mb-7;
+}
+
+.tarjeta-testimonio {
+  @apply relative bg-gray-900 rounded-lg p-5 space-y-4;
+}
+
+.perfil-contenedor {
+  @apply flex items-center gap-4;
+}
+
+.perfil-img {
+  @apply w-14 rounded-full border;
+}
+
+.perfil-nombre {
+  @apply text-beige-neutral font-medium;
+}
+
+.testimonio-texto {
+  @apply italic text-gray-200;
+}
+
+.estrella {
+  @apply w-5 h-5 text-yellow-500;
+}
+
+/**nav**/
+.navbar {
+  @apply md:bg-gray-800 fixed top-0 w-full z-50;
+}
+
+.navbar-sub {
+  @apply fixed top-0 w-full z-50;
+}
+
+.nav-container-sub {
+  @apply mx-auto max-w-7xl px-2 sm:px-6 lg:px-8;
+}
+
+.nav-wrapper-sub {
+  @apply relative flex h-16 items-center justify-between;
+}
+
+.mobile-toggle-wrapper {
+  @apply absolute inset-y-0 right-0 flex items-center sm:hidden;
+}
+
+.mobile-button {
+  @apply relative inline-flex items-center justify-center rounded-md p-2 text-gray-400 bg-black hover:text-white ring-2 focus:ring-2 focus:ring-white focus:outline-hidden focus:ring-inset;
+}
+
+.icon-open {
+  @apply size-6 stroke-3 stroke-gray-400 hover:stroke-gray-400;
+}
+
+.icon-close {
+  @apply size-6;
+}
+
+.nav-center-sub {
+  @apply flex flex-1 items-center justify-center;
+}
+
+.nav-links-sub {
+  @apply hidden sm:ml-6 sm:block;
+}
+
+.nav-link-sub {
+  @apply rounded-md px-3 py-2 text-sm font-medium text-gray-300 hover:bg-gray-700 hover:text-white;
+}
+
+.mobile-link {
+  @apply text-end block rounded-md px-3 py-2 text-base font-medium text-gray-300 hover:bg-black hover:text-white;
+}
+
+/**articulo**/
+
+.titulo {
+  @apply mt-2 font-semibold tracking-tight text-pretty text-gray-100 text-4xl;
+}
+
+.comentario {
+  @apply my-10 border-l border-purple-700 pl-9 italic;
+}
+
+.contenedor-img {
+  @apply w-full mt-4;
+}
+
+.image {
+  @apply rounded-2xl object-cover aspect-[2];
+}
+
+.subtitulo {
+  @apply mt-6 mb-4 text-2xl font-semibold;
+}
+
+.comentario {
+  @apply my-10 border-l border-purple-700 pl-9;
+}
+
+.subtituloprincipal {
+  @apply mt-16 text-3xl font-semibold tracking-tight text-pretty text-gray-100;
+}
+
+.listas {
+  @apply max-w-xl list-disc marker:text-gray-200 list-inside;
+}
+
+/**footer**/
+.footer-principal {
+  @apply flex flex-col items-center justify-center bg-black;
+}
+
+.footer-contenido {
+  @apply flex flex-col items-center mt-24 mb-[96px];
+}
+
+/**header blog**/
+.header-asteria {
+  @apply mx-auto max-w-2xl lg:mx-0;
+}
+
+.titulo-blog {
+  @apply text-4xl font-semibold tracking-tight text-pretty text-gray-900 sm:text-5xl;
+}
+
+.descripcion-blog {
+  @apply mt-2 text-lg/8 text-gray-600;
+}
+
+.grid-articulos {
+  @apply mx-auto mt-10 grid max-w-2xl grid-cols-1 gap-x-8 gap-y-16 border-t border-gray-200 pt-10 sm:mt-16 sm:pt-16 lg:mx-0 lg:max-w-none lg:grid-cols-3;
+}
+
+.articulo {
+  @apply flex max-w-xl flex-col items-start justify-between;
+}
+
+.capa-hover {
+  @apply bg-transparent hover:bg-black/50 transition-colors duration-300 absolute w-full h-full rounded-2xl;
+}
+
+.imagen-articulo {
+  @apply rounded-2xl object-cover md:aspect-[2] lg:aspect-[3/2];
+}
+
+.titulo-articulo {
+  @apply mt-3 text-lg/6 font-semibold text-gray-900 group-hover:text-gray-600;
+}
+
+.descripcion-articulo {
+  @apply mt-5 line-clamp-3 text-sm/6 text-gray-600;
+}
+
+/**footer articulo**/
+.footer-contenedor {
+  @apply px-6 py-20 md:py-24 lg:px-8;
+}
+
+.footer-nav {
+  @apply mb-[-1.5rem] flex flex-wrap justify-center gap-12 gap-y-3 text-sm leading-6;
+}
+
+.footer-link {
+  @apply text-gray-400 hover:text-gray-100;
+}
+
+.footer-social {
+  @apply mt-16 flex justify-center gap-10;
+}
+
+.footer-icon {
+  @apply size-6 fill-gray-400 hover:fill-gray-100;
+}
+
+.footer-copyright {
+  @apply mt-10 text-center text-sm leading-6 text-gray-400;
+}
+
+/**estilos landing**/
+.main-container {
+  @apply h-screen flex justify-center items-center bg-black;
+}
+
+.section-center {
+  @apply h-full flex justify-center;
+}
+
+.content-wrapper {
+  @apply flex flex-col md:justify-around items-center;
+}
+
+.logo-image {
+  @apply mx-auto w-20 my-6;
+}
+
+.main-image {
+  @apply object-cover h-64 mx-auto xl:aspect-[3/2] mask-b-from-95% mask-b-to-95% md:mask-x-from-70% md:mask-x-to-90%;
+}
+
+.title {
+  @apply text-gray-300 font-bold text-4xl text-center;
+}
+
+.subtitle {
+  @apply text-gray-300 max-w-2xs mx-auto text-center mt-4 first:mt-4;
+}
+
+.button-group {
+  @apply grid grid-cols-1 md:grid-cols-2 w-full gap-4 px-4 mt-4;
+}
+
+.btn-whatsapp {
+  @apply text-center bg-emerald-700 rounded-sm py-2 text-gray-200 hover:bg-emerald-600 font-medium;
+}
